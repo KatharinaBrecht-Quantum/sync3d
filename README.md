@@ -30,6 +30,8 @@ By decoupling the data computing pipeline, it allows researchers and developers 
 
 Please view the officially rendered package vignettes, architectural documentation, and permanent archive directly on CRAN and Zenodo:
 
+*   👉 **[Introduction to sync3d: Bypassing 3D Animation Limits](https://cran.r-project.org/web/packages/sync3d/vignettes/sync3d.html)**
+*   👉 **[sync3d: Connecting Discrete Geometry with Continuous Time-Waves](https://cran.r-project.org/web/packages/sync3d/vignettes/sync3d.pdf)**
 *   👉 **[Official CRAN Package Page & Manuals](https://cran.r-project.org/web/packages/sync3d/index.html)**
 *   👉 **[Zenodo Permanent Software Archive (DOI: 10.5281/zenodo.24862916)](https://doi.org/10.5281/zenodo.24862916)**
 
